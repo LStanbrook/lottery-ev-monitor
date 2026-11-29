@@ -1,18 +1,18 @@
 {
  "lotto": [
-  "2026-11-28T08:57+00:00",
+  "2026-11-29T12:12+00:00",
   {
-   "jackpot": 3400000.0,
+   "jackpot": 2000000.0,
    "breakdown": {
     "Match 6": {
      "label": "Match 6",
-     "prize": 2000000.0,
+     "prize": 3454492.0,
      "cells": {
-      "Prize": "\u00a32,000,000",
+      "Prize": "\u00a33,454,492",
       "Round 1 Winners": "0",
-      "Round 2 Winners": "0",
-      "Total Winners": "Rollover 0",
-      "Prize Fund Amount": "\u00a30"
+      "Round 2 Winners": "1",
+      "Total Winners": "1",
+      "Prize Fund Amount": "\u00a33,454,492"
      }
     },
     "Match 5 plus Bonus": {
@@ -21,9 +21,9 @@
      "cells": {
       "Prize": "\u00a31,000,000",
       "Round 1 Winners": "1",
-      "Round 2 Winners": "1",
-      "Total Winners": "2",
-      "Prize Fund Amount": "\u00a32,000,000"
+      "Round 2 Winners": "5",
+      "Total Winners": "6",
+      "Prize Fund Amount": "\u00a36,000,000"
      }
     },
     "Match 5": {
@@ -31,10 +31,10 @@
      "prize": 1000.0,
      "cells": {
       "Prize": "\u00a31,000",
-      "Round 1 Winners": "22",
-      "Round 2 Winners": "34",
-      "Total Winners": "56",
-      "Prize Fund Amount": "\u00a356,000"
+      "Round 1 Winners": "44",
+      "Round 2 Winners": "222",
+      "Total Winners": "266",
+      "Prize Fund Amount": "\u00a3266,000"
      }
     },
     "Match 4": {
@@ -42,10 +42,10 @@
      "prize": 50.0,
      "cells": {
       "Prize": "\u00a350",
-      "Round 1 Winners": "1,942",
-      "Round 2 Winners": "2,744",
-      "Total Winners": "4,686",
-      "Prize Fund Amount": "\u00a3234,300"
+      "Round 1 Winners": "3,590",
+      "Round 2 Winners": "9,962",
+      "Total Winners": "13,552",
+      "Prize Fund Amount": "\u00a3677,600"
      }
     },
     "Match 3": {
@@ -53,10 +53,10 @@
      "prize": 10.0,
      "cells": {
       "Prize": "\u00a310",
-      "Round 1 Winners": "49,394",
-      "Round 2 Winners": "61,174",
-      "Total Winners": "110,568",
-      "Prize Fund Amount": "\u00a31,105,680"
+      "Round 1 Winners": "89,362",
+      "Round 2 Winners": "158,304",
+      "Total Winners": "247,666",
+      "Prize Fund Amount": "\u00a32,476,660"
      }
     },
     "Match 2": {
@@ -64,16 +64,16 @@
      "prize": 1.0,
      "cells": {
       "Prize": "\u00a31",
-      "Round 1 Winners": "483,170",
-      "Round 2 Winners": "535,819",
-      "Total Winners": "1,018,989",
-      "Prize Fund Amount": "\u00a31,018,989"
+      "Round 1 Winners": "842,263",
+      "Round 2 Winners": "1,090,275",
+      "Total Winners": "1,932,538",
+      "Prize Fund Amount": "\u00a31,932,538"
      }
     }
    },
-   "breakdown_url": "/lotto/results-25-11-2026",
+   "breakdown_url": "/lotto/results-28-11-2026",
    "recent_jackpots": [
-    3400000.0,
+    3454492.0,
     2000000.0,
     12000000.0,
     2839890.0,
@@ -82,7 +82,7 @@
   }
  ],
  "euromillions": [
-  "2026-11-28T08:57+00:00",
+  "2026-11-29T12:12+00:00",
   {
    "jackpot": 56000000.0,
    "breakdown": {
