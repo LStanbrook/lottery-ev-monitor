@@ -1,6 +1,6 @@
 {
  "lotto": [
-  "2026-11-30T09:56+00:00",
+  "2026-12-01T10:00+00:00",
   {
    "jackpot": 2000000.0,
    "breakdown": {
@@ -82,7 +82,7 @@
   }
  ],
  "euromillions": [
-  "2026-11-30T09:56+00:00",
+  "2026-12-01T10:00+00:00",
   {
    "jackpot": 56000000.0,
    "breakdown": {
@@ -232,18 +232,18 @@
   }
  ],
  "powerball": [
-  "2026-11-22T21:28+00:00",
+  "2026-12-01T10:00+00:00",
   {
-   "jackpot": 10000000.0,
+   "jackpot": 40000000.0,
    "breakdown": {
     "Match 5 plus Powerball": {
      "label": "Match 5 plus Powerball",
-     "prize": 60505070.0,
+     "prize": 34092767.0,
      "cells": {
-      "Prize": "\u00a360,505,070.00",
+      "Prize": "\u00a334,092,767.00",
       "UK Winners": "0",
-      "U.S. Winners": "1",
-      "Total Winners": "1",
+      "U.S. Winners": "0",
+      "Total Winners": "Rollover 0",
       "UK Prize Fund": "\u00a30.00"
      }
     },
@@ -260,79 +260,79 @@
     },
     "Match 4 plus Powerball": {
      "label": "Match 4 plus Powerball",
-     "prize": 0.0,
+     "prize": 13814.2,
      "cells": {
-      "Prize": "\u00a30.00",
-      "UK Winners": "0",
-      "U.S. Winners": "8",
-      "Total Winners": "8",
-      "UK Prize Fund": "\u00a30.00"
+      "Prize": "\u00a313,814.20",
+      "UK Winners": "1",
+      "U.S. Winners": "3",
+      "Total Winners": "4",
+      "UK Prize Fund": "\u00a313,814.20"
      }
     },
     "Match 4": {
      "label": "Match 4",
-     "prize": 1205.9,
+     "prize": 7551.7,
      "cells": {
-      "Prize": "\u00a31,205.90",
-      "UK Winners": "12",
-      "U.S. Winners": "258",
-      "Total Winners": "270",
-      "UK Prize Fund": "\u00a314,470.80"
+      "Prize": "\u00a37,551.70",
+      "UK Winners": "1",
+      "U.S. Winners": "126",
+      "Total Winners": "127",
+      "UK Prize Fund": "\u00a37,551.70"
      }
     },
     "Match 3 plus Powerball": {
      "label": "Match 3 plus Powerball",
-     "prize": 656.0,
+     "prize": 541.0,
      "cells": {
-      "Prize": "\u00a3656.00",
-      "UK Winners": "25",
-      "U.S. Winners": "656",
-      "Total Winners": "681",
-      "UK Prize Fund": "\u00a316,400.00"
+      "Prize": "\u00a3541.00",
+      "UK Winners": "16",
+      "U.S. Winners": "363",
+      "Total Winners": "379",
+      "UK Prize Fund": "\u00a38,656.00"
      }
     },
     "Match 3": {
      "label": "Match 3",
-     "prize": 61.0,
+     "prize": 61.2,
      "cells": {
-      "Prize": "\u00a361.00",
-      "UK Winners": "701",
-      "U.S. Winners": "16,739",
-      "Total Winners": "17,440",
-      "UK Prize Fund": "\u00a342,761.00"
+      "Prize": "\u00a361.20",
+      "UK Winners": "370",
+      "U.S. Winners": "8,609",
+      "Total Winners": "8,979",
+      "UK Prize Fund": "\u00a322,644.00"
      }
     },
     "Match 2 plus Powerball": {
      "label": "Match 2 plus Powerball",
-     "prize": 36.9,
+     "prize": 38.1,
      "cells": {
-      "Prize": "\u00a336.90",
-      "UK Winners": "566",
-      "U.S. Winners": "13,120",
-      "Total Winners": "13,686",
-      "UK Prize Fund": "\u00a320,885.40"
+      "Prize": "\u00a338.10",
+      "UK Winners": "290",
+      "U.S. Winners": "7,611",
+      "Total Winners": "7,901",
+      "UK Prize Fund": "\u00a311,049.00"
      }
     },
     "Match 1 plus Powerball": {
      "label": "Match 1 plus Powerball",
-     "prize": 18.4,
+     "prize": 16.3,
      "cells": {
-      "Prize": "\u00a318.40",
-      "UK Winners": "4,279",
-      "U.S. Winners": "101,015",
-      "Total Winners": "105,294",
-      "UK Prize Fund": "\u00a378,733.60"
+      "Prize": "\u00a316.30",
+      "UK Winners": "2,573",
+      "U.S. Winners": "58,098",
+      "Total Winners": "60,671",
+      "UK Prize Fund": "\u00a341,939.90"
      }
     },
     "Match 0 plus Powerball": {
      "label": "Match 0 plus Powerball",
-     "prize": 14.8,
+     "prize": 12.8,
      "cells": {
-      "Prize": "\u00a314.80",
-      "UK Winners": "9,946",
-      "U.S. Winners": "235,624",
-      "Total Winners": "245,570",
-      "UK Prize Fund": "\u00a3147,200.80"
+      "Prize": "\u00a312.80",
+      "UK Winners": "6,096",
+      "U.S. Winners": "136,461",
+      "Total Winners": "142,557",
+      "UK Prize Fund": "\u00a378,028.80"
      }
     },
     "Match 2": {
@@ -340,10 +340,10 @@
      "prize": 8.0,
      "cells": {
       "Prize": "\u00a38.00",
-      "UK Winners": "15,558",
+      "UK Winners": "7,937",
       "U.S. Winners": "0",
-      "Total Winners": "15,558",
-      "UK Prize Fund": "\u00a3124,464.00"
+      "Total Winners": "7,937",
+      "UK Prize Fund": "\u00a363,496.00"
      }
     },
     "Totals": {
@@ -351,14 +351,14 @@
      "prize": null,
      "cells": {
       "Prize": "-",
-      "UK Winners": "31,087",
-      "U.S. Winners": "367,421",
-      "Total Winners": "398,508",
-      "UK Prize Fund": "\u00a3444,915.60"
+      "UK Winners": "17,284",
+      "U.S. Winners": "211,271",
+      "Total Winners": "228,555",
+      "UK Prize Fund": "\u00a3247,179.60"
      }
     }
    },
-   "breakdown_url": "/powerball/results-22-11-2026",
+   "breakdown_url": "/powerball/results-01-12-2026",
    "recent_jackpots": []
   }
  ]
