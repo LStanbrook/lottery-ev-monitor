@@ -1,6 +1,6 @@
 {
  "lotto": [
-  "2026-12-11T09:47+00:00",
+  "2026-12-12T10:11+00:00",
   {
    "jackpot": 5800000.0,
    "breakdown": {
@@ -73,147 +73,147 @@
    },
    "breakdown_url": "/lotto/results-09-12-2026",
    "recent_jackpots": [
+    5800000.0,
     4348150.0,
     3454072.0,
     2000000.0,
-    3454492.0,
-    2000000.0
+    3454492.0
    ]
   }
  ],
  "euromillions": [
-  "2026-12-11T09:47+00:00",
+  "2026-12-12T10:11+00:00",
   {
-   "jackpot": 131000000.0,
+   "jackpot": 14000000.0,
    "breakdown": {
     "Match 5 and 2 Stars": {
      "label": "Match 5 and 2 Stars",
-     "prize": 118462897.0,
+     "prize": 131711753.0,
      "cells": {
-      "Prize": "\u00a3118,462,897.00",
+      "Prize": "\u00a3131,711,753.00",
       "UK Winners": "0",
-      "Total Winners": "Rollover 0",
+      "Total Winners": "1",
       "UK Prize Fund": "\u00a30.00"
      }
     },
     "Match 5 and 1 Star": {
      "label": "Match 5 and 1 Star",
-     "prize": 87792.3,
+     "prize": 180022.2,
      "cells": {
-      "Prize": "\u00a387,792.30",
-      "UK Winners": "1",
-      "Total Winners": "6",
-      "UK Prize Fund": "\u00a387,792.30"
+      "Prize": "\u00a3180,022.20",
+      "UK Winners": "2",
+      "Total Winners": "4",
+      "UK Prize Fund": "\u00a3360,044.40"
      }
     },
     "Match 5": {
      "label": "Match 5",
-     "prize": 13679.0,
+     "prize": 33659.3,
      "cells": {
-      "Prize": "\u00a313,679.00",
-      "UK Winners": "2",
-      "Total Winners": "9",
-      "UK Prize Fund": "\u00a327,358.00"
+      "Prize": "\u00a333,659.30",
+      "UK Winners": "1",
+      "Total Winners": "5",
+      "UK Prize Fund": "\u00a333,659.30"
      }
     },
     "Match 4 and 2 Stars": {
      "label": "Match 4 and 2 Stars",
-     "prize": 697.2,
+     "prize": 1092.0,
      "cells": {
-      "Prize": "\u00a3697.20",
-      "UK Winners": "16",
-      "Total Winners": "55",
-      "UK Prize Fund": "\u00a311,155.20"
+      "Prize": "\u00a31,092.00",
+      "UK Winners": "14",
+      "Total Winners": "48",
+      "UK Prize Fund": "\u00a315,288.00"
      }
     },
     "Match 4 and 1 Star": {
      "label": "Match 4 and 1 Star",
-     "prize": 75.6,
+     "prize": 98.1,
      "cells": {
-      "Prize": "\u00a375.60",
-      "UK Winners": "232",
-      "Total Winners": "934",
-      "UK Prize Fund": "\u00a317,539.20"
+      "Prize": "\u00a398.10",
+      "UK Winners": "244",
+      "Total Winners": "984",
+      "UK Prize Fund": "\u00a323,936.40"
      }
     },
     "Match 3 and 2 Stars": {
      "label": "Match 3 and 2 Stars",
-     "prize": 29.7,
+     "prize": 49.3,
      "cells": {
-      "Prize": "\u00a329.70",
-      "UK Winners": "644",
-      "Total Winners": "2,508",
-      "UK Prize Fund": "\u00a319,126.80"
+      "Prize": "\u00a349.30",
+      "UK Winners": "547",
+      "Total Winners": "2,069",
+      "UK Prize Fund": "\u00a326,967.10"
      }
     },
     "Match 4": {
      "label": "Match 4",
-     "prize": 26.5,
+     "prize": 35.5,
      "cells": {
-      "Prize": "\u00a326.50",
-      "UK Winners": "515",
-      "Total Winners": "1,973",
-      "UK Prize Fund": "\u00a313,647.50"
+      "Prize": "\u00a335.50",
+      "UK Winners": "528",
+      "Total Winners": "2,017",
+      "UK Prize Fund": "\u00a318,744.00"
      }
     },
     "Match 2 and 2 Stars": {
      "label": "Match 2 and 2 Stars",
-     "prize": 7.2,
+     "prize": 11.7,
      "cells": {
-      "Prize": "\u00a37.20",
-      "UK Winners": "9,016",
-      "Total Winners": "36,291",
-      "UK Prize Fund": "\u00a364,915.20"
+      "Prize": "\u00a311.70",
+      "UK Winners": "8,156",
+      "Total Winners": "30,607",
+      "UK Prize Fund": "\u00a395,425.20"
      }
     },
     "Match 3 and 1 Star": {
      "label": "Match 3 and 1 Star",
-     "prize": 7.3,
+     "prize": 8.9,
      "cells": {
-      "Prize": "\u00a37.30",
-      "UK Winners": "10,290",
-      "Total Winners": "39,775",
-      "UK Prize Fund": "\u00a375,117.00"
+      "Prize": "\u00a38.90",
+      "UK Winners": "11,486",
+      "Total Winners": "44,515",
+      "UK Prize Fund": "\u00a3102,225.40"
      }
     },
     "Match 3": {
      "label": "Match 3",
-     "prize": 6.5,
+     "prize": 7.9,
      "cells": {
-      "Prize": "\u00a36.50",
-      "UK Winners": "22,369",
-      "Total Winners": "83,307",
-      "UK Prize Fund": "\u00a3145,398.50"
+      "Prize": "\u00a37.90",
+      "UK Winners": "23,877",
+      "Total Winners": "93,527",
+      "UK Prize Fund": "\u00a3188,628.30"
      }
     },
     "Match 1 and 2 Stars": {
      "label": "Match 1 and 2 Stars",
-     "prize": 3.6,
+     "prize": 5.3,
      "cells": {
-      "Prize": "\u00a33.60",
-      "UK Winners": "44,473",
-      "Total Winners": "181,376",
-      "UK Prize Fund": "\u00a3160,102.80"
+      "Prize": "\u00a35.30",
+      "UK Winners": "44,149",
+      "Total Winners": "168,254",
+      "UK Prize Fund": "\u00a3233,989.70"
      }
     },
     "Match 2 and 1 Star": {
      "label": "Match 2 and 1 Star",
-     "prize": 3.7,
+     "prize": 4.1,
      "cells": {
-      "Prize": "\u00a33.70",
-      "UK Winners": "145,099",
-      "Total Winners": "558,442",
-      "UK Prize Fund": "\u00a3536,866.30"
+      "Prize": "\u00a34.10",
+      "UK Winners": "177,628",
+      "Total Winners": "682,867",
+      "UK Prize Fund": "\u00a3728,274.80"
      }
     },
     "Match 2": {
      "label": "Match 2",
-     "prize": 2.8,
+     "prize": 3.2,
      "cells": {
-      "Prize": "\u00a32.80",
-      "UK Winners": "317,032",
-      "Total Winners": "1,184,847",
-      "UK Prize Fund": "\u00a3887,689.60"
+      "Prize": "\u00a33.20",
+      "UK Winners": "364,470",
+      "Total Winners": "1,420,182",
+      "UK Prize Fund": "\u00a31,166,304.00"
      }
     },
     "Totals": {
@@ -221,18 +221,18 @@
      "prize": null,
      "cells": {
       "Prize": "-",
-      "UK Winners": "549,689",
-      "Total Winners": "2,089,523",
-      "UK Prize Fund": "\u00a32,046,708.40"
+      "UK Winners": "631,102",
+      "Total Winners": "2,445,080",
+      "UK Prize Fund": "\u00a32,993,486.60"
      }
     }
    },
-   "breakdown_url": "/euromillions/results-08-12-2026",
+   "breakdown_url": "/euromillions/results-11-12-2026",
    "recent_jackpots": []
   }
  ],
  "powerball": [
-  "2026-12-11T09:47+00:00",
+  "2026-12-12T10:11+00:00",
   {
    "jackpot": 10000000.0,
    "breakdown": {
